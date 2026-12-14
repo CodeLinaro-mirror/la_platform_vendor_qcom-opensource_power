@@ -142,5 +142,25 @@
             0x40800100, 1094, 0x43034000, 0x0A, 0x43020000, 0x44, 0x43014000, 0x0, 0x41000100, 6,
             0x40CEC000, 0x1, 0x41018110, 0x1, 0x41018130, 0x1"/>
 
+
+
+        <!-- multi camera 30fps enable 8 cores-->
+        <!--L CPU CORE 0 SCHED LOAD BOOST -->
+        <!--L CPU cluster min freq of 1094Mhz -->
+        <!--CPUBW HWMON - Set sample_ms 10 -->
+        <!--CPUBW HWMON - Set io_percent 68 -->
+        <!--CPUBW HWMON - Set up_scale 0 -->
+        <!--L CPU core ctl min cpus 6 -->
+        <!--Set uclamp latency sensitivity to 1 -->
+        <!--L CPU CORE 1 - Set to online -->
+        <!--L CPU CORE 3 - Set to online -->
+        <!--B CPU CORE 6 - Set to online -->
+        <!--B CPU CORE 7 - Set to online -->
+        <Config
+            Id="0x00001338" Enable="true" Timeout="0" Target="pitti_wear32"
+            Resources="0x40C68100, -10,
+            0x40800100, 1094, 0x43034000, 0x0A, 0x43020000, 0x44, 0x43014000, 0x0, 0x41000100, 6,
+            0x40CEC000, 0x1, 0x41018110, 0x1, 0x41018130, 0x1, 0x41018000, 0x1, 0x41018010, 0x1"/>
+
     </Powerhint>
 </HintConfigs>
